@@ -1,9 +1,6 @@
-_This documentation is currently a work in progress. If you have any difficulties please post a documentation issue on the issue queue and I will try to get to ASAP. Thank you for your patience!_
-
-# Link-outs
 In Tripal BLAST "Linkouts" refer to changing the hit name in the BLAST results table to a link. This link usually gives the user additional information and may link to pages in your Tripal site, external websites or genome browsers. You can configure link-outs per BLAST Database and depending on the type, many link-outs support regular expression for extracting parts of the name. The types provided by Tripal BLAST also require you select a Tripal Database (Tripal > Chado Modules > Databases) which contains the URL information for the link. If the link-out types supplied by Tripal BLAST do not fit your needs you can create a custom type using the documentation below.
 
-## Custom Link-outs
+# Custom Link-outs
 To create custom link-outs for Tripal BLAST you need to first create your own Drupal module. If you are unfamiliar with this process there are a number of good tutorial available in addition to the [Drupal Documentation](https://www.drupal.org/developing/modules/7).
 
 Once you have a custom module you need to implement hook_blast_linkout_info() to tell Tripal BLAST about your custom link-out. You do this by creating a function with the name of your module replacing the word "hook". For example:
